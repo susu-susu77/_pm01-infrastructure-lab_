@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img"><title>TechStore: Магазин: кассы, администрация, серверная</title>
+<rect x="0" y="0" width="1000" height="620" rx="0" fill="#f4faf7" stroke="#f4faf7" stroke-width="2"/>
+<rect x="0" y="0" width="1000" height="100" rx="0" fill="#163E32" stroke="#163E32" stroke-width="2"/>
+<text x="35" y="38" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#ffffff">TechStore</text>
+<text x="35" y="70" font-family="Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#9CE1BE">Магазин: кассы, администрация, серверная</text>
+<text x="965" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#9CE1BE">S2-03 / ред. 2</text>
+<rect x="70" y="140" width="220" height="70" rx="12" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="180.0" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563a6">PC-CASH</text>
+<text x="180.0" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">VLAN 10 · кассир</text>
+<polyline points="180,210 180,270 420,270 420,300" fill="none" stroke="#2563a6" stroke-width="3" stroke-linejoin="round"/>
+<text x="180" y="244" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">Fa0/1</text>
+<rect x="390" y="140" width="220" height="70" rx="12" fill="#ffffff" stroke="#7654a6" stroke-width="2"/>
+<text x="500.0" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#7654a6">PC-ADMIN</text>
+<text x="500.0" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#7654a6">VLAN 20 · менеджер</text>
+<polyline points="500,210 500,300" fill="none" stroke="#7654a6" stroke-width="3" stroke-linejoin="round"/>
+<text x="500" y="244" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#7654a6">Fa0/3</text>
+<rect x="710" y="140" width="220" height="70" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="820.0" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">SRV</text>
+<text x="820.0" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">VLAN 30 · HTTP</text>
+<polyline points="820,210 820,270 580,270 580,300" fill="none" stroke="#277a53" stroke-width="3" stroke-linejoin="round"/>
+<text x="820" y="244" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">Fa0/5</text>
+<rect x="385" y="300" width="230" height="65" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="500.0" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">SW1 · 2960</text>
+<text x="500.0" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">Access: VLAN 10 / 20 / 30</text>
+<polyline points="500,365 500,438" fill="none" stroke="#277a53" stroke-width="5" stroke-linejoin="round"/>
+<text x="615" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">Gi0/1 ↔ Gi0/0</text>
+<text x="615" y="410" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">trunk 10,20,30</text>
+<rect x="385" y="438" width="230" height="65" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="500.0" y="463" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">R1 · 1941</text>
+<text x="500.0" y="484" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">ACL IN: .10 и .20</text>
+<rect x="25" y="540" width="950" height="58" rx="12" fill="#e1f1e8" stroke="#d0e7dc" stroke-width="2"/>
+<text x="500" y="562" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#277a53">IP-адреса / маски / шлюзы — по индивидуальной строке VARIANTS.md</text>
+<text x="500" y="584" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">ACL — на входе R1; проверки до и после — в S2-03.md</text>
+</svg>

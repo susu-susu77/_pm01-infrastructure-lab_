@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img"><title>LogiTrans: Склад и диспетчерская: два коммутатора</title>
+<rect x="0" y="0" width="1000" height="620" rx="0" fill="#f4faf7" stroke="#f4faf7" stroke-width="2"/>
+<rect x="0" y="0" width="1000" height="100" rx="0" fill="#163E32" stroke="#163E32" stroke-width="2"/>
+<text x="35" y="38" font-family="Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#ffffff">LogiTrans</text>
+<text x="35" y="70" font-family="Arial, sans-serif" font-size="19" font-weight="normal" text-anchor="start" fill="#9CE1BE">Склад и диспетчерская: два коммутатора</text>
+<text x="965" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#9CE1BE">S2-03 / ред. 2</text>
+<rect x="90" y="140" width="225" height="70" rx="12" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="202.5" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563a6">PC-WH</text>
+<text x="202.5" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">VLAN 30 · склад</text>
+<rect x="430" y="140" width="225" height="70" rx="12" fill="#ffffff" stroke="#2563a6" stroke-width="2"/>
+<text x="542.5" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563a6">PC-DISP</text>
+<text x="542.5" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">VLAN 30 · диспетчер</text>
+<rect x="690" y="140" width="220" height="70" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="800.0" y="165" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">SRV</text>
+<text x="800.0" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">VLAN 40 · HTTP</text>
+<polyline points="202,210 202,300" fill="none" stroke="#2563a6" stroke-width="3" stroke-linejoin="round"/>
+<text x="253" y="260" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">Fa0/2</text>
+<polyline points="542,210 542,268 580,268 580,300" fill="none" stroke="#2563a6" stroke-width="3" stroke-linejoin="round"/>
+<text x="568" y="248" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2563a6">Fa0/4</text>
+<polyline points="800,210 800,268 720,268 720,300" fill="none" stroke="#277a53" stroke-width="3" stroke-linejoin="round"/>
+<text x="770" y="248" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">Fa0/6</text>
+<rect x="90" y="300" width="225" height="65" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="202.5" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">SW1 · 2960</text>
+<text x="202.5" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">Склад</text>
+<rect x="535" y="300" width="230" height="65" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="650.0" y="325" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">SW2 · 2960</text>
+<text x="650.0" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">Диспетчерская</text>
+<polyline points="315,332 535,332" fill="none" stroke="#277a53" stroke-width="5" stroke-linejoin="round"/>
+<text x="425" y="306" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">Gi0/1 ↔ Gi0/2</text>
+<text x="425" y="322" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">trunk 30,40</text>
+<polyline points="650,365 650,438" fill="none" stroke="#277a53" stroke-width="5" stroke-linejoin="round"/>
+<text x="785" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">Gi0/1 ↔ Gi0/0</text>
+<text x="785" y="410" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#47655a">trunk 30,40</text>
+<rect x="535" y="438" width="230" height="65" rx="12" fill="#ffffff" stroke="#277a53" stroke-width="2"/>
+<text x="650.0" y="463" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#277a53">R1 · 1941</text>
+<text x="650.0" y="484" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">ACL IN: .30</text>
+<rect x="25" y="540" width="950" height="58" rx="12" fill="#e1f1e8" stroke="#d0e7dc" stroke-width="2"/>
+<text x="500" y="562" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#277a53">IP-адреса / маски / шлюзы — по индивидуальной строке VARIANTS.md</text>
+<text x="500" y="584" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#277a53">ACL — на входе R1; проверки до и после — в S2-03.md</text>
+</svg>

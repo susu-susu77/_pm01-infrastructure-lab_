@@ -1,0 +1,908 @@
+[
+  {
+    "variant": "1.1",
+    "company": "TechStore",
+    "unit": "Магазин №1",
+    "unit_code": "TS-11",
+    "folder": "variants/techstore/1-1",
+    "company_number": "1",
+    "schema": "s2_ts",
+    "table": "inventory",
+    "object": "Товары",
+    "field1": "sku",
+    "field2": "product",
+    "work": "work/sprint-02/TS-11",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-CASH",
+          "vlan": 10,
+          "ip": "10.11.10.10",
+          "gateway": "10.11.10.1",
+          "port": "SW1 Fa0/1"
+        },
+        {
+          "name": "PC-ADMIN",
+          "vlan": 20,
+          "ip": "10.11.20.10",
+          "gateway": "10.11.20.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "SRV",
+          "vlan": 30,
+          "ip": "10.11.30.10",
+          "gateway": "10.11.30.1",
+          "port": "SW1 Fa0/5"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.10",
+          "vlan": 10,
+          "ip": "10.11.10.1",
+          "subnet": "10.11.10.0/24"
+        },
+        {
+          "interface": "Gi0/0.20",
+          "vlan": 20,
+          "ip": "10.11.20.1",
+          "subnet": "10.11.20.0/24"
+        },
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.11.30.1",
+          "subnet": "10.11.30.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (10,20,30)"
+      ]
+    }
+  },
+  {
+    "variant": "1.2",
+    "company": "TechStore",
+    "unit": "Магазин №2",
+    "unit_code": "TS-12",
+    "folder": "variants/techstore/1-2",
+    "company_number": "1",
+    "schema": "s2_ts",
+    "table": "inventory",
+    "object": "Товары",
+    "field1": "sku",
+    "field2": "product",
+    "work": "work/sprint-02/TS-12",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-CASH",
+          "vlan": 10,
+          "ip": "10.12.10.10",
+          "gateway": "10.12.10.1",
+          "port": "SW1 Fa0/1"
+        },
+        {
+          "name": "PC-ADMIN",
+          "vlan": 20,
+          "ip": "10.12.20.10",
+          "gateway": "10.12.20.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "SRV",
+          "vlan": 30,
+          "ip": "10.12.30.10",
+          "gateway": "10.12.30.1",
+          "port": "SW1 Fa0/5"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.10",
+          "vlan": 10,
+          "ip": "10.12.10.1",
+          "subnet": "10.12.10.0/24"
+        },
+        {
+          "interface": "Gi0/0.20",
+          "vlan": 20,
+          "ip": "10.12.20.1",
+          "subnet": "10.12.20.0/24"
+        },
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.12.30.1",
+          "subnet": "10.12.30.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (10,20,30)"
+      ]
+    }
+  },
+  {
+    "variant": "1.3",
+    "company": "TechStore",
+    "unit": "Магазин №3",
+    "unit_code": "TS-13",
+    "folder": "variants/techstore/1-3",
+    "company_number": "1",
+    "schema": "s2_ts",
+    "table": "inventory",
+    "object": "Товары",
+    "field1": "sku",
+    "field2": "product",
+    "work": "work/sprint-02/TS-13",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-CASH",
+          "vlan": 10,
+          "ip": "10.13.10.10",
+          "gateway": "10.13.10.1",
+          "port": "SW1 Fa0/1"
+        },
+        {
+          "name": "PC-ADMIN",
+          "vlan": 20,
+          "ip": "10.13.20.10",
+          "gateway": "10.13.20.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "SRV",
+          "vlan": 30,
+          "ip": "10.13.30.10",
+          "gateway": "10.13.30.1",
+          "port": "SW1 Fa0/5"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.10",
+          "vlan": 10,
+          "ip": "10.13.10.1",
+          "subnet": "10.13.10.0/24"
+        },
+        {
+          "interface": "Gi0/0.20",
+          "vlan": 20,
+          "ip": "10.13.20.1",
+          "subnet": "10.13.20.0/24"
+        },
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.13.30.1",
+          "subnet": "10.13.30.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (10,20,30)"
+      ]
+    }
+  },
+  {
+    "variant": "1.4",
+    "company": "TechStore",
+    "unit": "Магазин №4",
+    "unit_code": "TS-14",
+    "folder": "variants/techstore/1-4",
+    "company_number": "1",
+    "schema": "s2_ts",
+    "table": "inventory",
+    "object": "Товары",
+    "field1": "sku",
+    "field2": "product",
+    "work": "work/sprint-02/TS-14",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-CASH",
+          "vlan": 10,
+          "ip": "10.14.10.10",
+          "gateway": "10.14.10.1",
+          "port": "SW1 Fa0/1"
+        },
+        {
+          "name": "PC-ADMIN",
+          "vlan": 20,
+          "ip": "10.14.20.10",
+          "gateway": "10.14.20.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "SRV",
+          "vlan": 30,
+          "ip": "10.14.30.10",
+          "gateway": "10.14.30.1",
+          "port": "SW1 Fa0/5"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.10",
+          "vlan": 10,
+          "ip": "10.14.10.1",
+          "subnet": "10.14.10.0/24"
+        },
+        {
+          "interface": "Gi0/0.20",
+          "vlan": 20,
+          "ip": "10.14.20.1",
+          "subnet": "10.14.20.0/24"
+        },
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.14.30.1",
+          "subnet": "10.14.30.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (10,20,30)"
+      ]
+    }
+  },
+  {
+    "variant": "2.1",
+    "company": "LogiTrans",
+    "unit": "Склад №1",
+    "unit_code": "LT-21",
+    "folder": "variants/logitrans/2-1",
+    "company_number": "2",
+    "schema": "s2_lt",
+    "table": "shipments",
+    "object": "Отправления",
+    "field1": "tracking",
+    "field2": "destination",
+    "work": "work/sprint-02/LT-21",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-WH",
+          "vlan": 30,
+          "ip": "10.21.30.10",
+          "gateway": "10.21.30.1",
+          "port": "SW1 Fa0/2"
+        },
+        {
+          "name": "PC-DISP",
+          "vlan": 30,
+          "ip": "10.21.30.11",
+          "gateway": "10.21.30.1",
+          "port": "SW2 Fa0/4"
+        },
+        {
+          "name": "SRV",
+          "vlan": 40,
+          "ip": "10.21.40.10",
+          "gateway": "10.21.40.1",
+          "port": "SW2 Fa0/6"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.21.30.1",
+          "subnet": "10.21.30.0/24"
+        },
+        {
+          "interface": "Gi0/0.40",
+          "vlan": 40,
+          "ip": "10.21.40.1",
+          "subnet": "10.21.40.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ SW2 Gi0/2 (30,40)",
+        "SW2 Gi0/1 ↔ R1 Gi0/0 (30,40)"
+      ]
+    }
+  },
+  {
+    "variant": "2.2",
+    "company": "LogiTrans",
+    "unit": "Склад №2",
+    "unit_code": "LT-22",
+    "folder": "variants/logitrans/2-2",
+    "company_number": "2",
+    "schema": "s2_lt",
+    "table": "shipments",
+    "object": "Отправления",
+    "field1": "tracking",
+    "field2": "destination",
+    "work": "work/sprint-02/LT-22",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-WH",
+          "vlan": 30,
+          "ip": "10.22.30.10",
+          "gateway": "10.22.30.1",
+          "port": "SW1 Fa0/2"
+        },
+        {
+          "name": "PC-DISP",
+          "vlan": 30,
+          "ip": "10.22.30.11",
+          "gateway": "10.22.30.1",
+          "port": "SW2 Fa0/4"
+        },
+        {
+          "name": "SRV",
+          "vlan": 40,
+          "ip": "10.22.40.10",
+          "gateway": "10.22.40.1",
+          "port": "SW2 Fa0/6"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.22.30.1",
+          "subnet": "10.22.30.0/24"
+        },
+        {
+          "interface": "Gi0/0.40",
+          "vlan": 40,
+          "ip": "10.22.40.1",
+          "subnet": "10.22.40.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ SW2 Gi0/2 (30,40)",
+        "SW2 Gi0/1 ↔ R1 Gi0/0 (30,40)"
+      ]
+    }
+  },
+  {
+    "variant": "2.3",
+    "company": "LogiTrans",
+    "unit": "Склад №3",
+    "unit_code": "LT-23",
+    "folder": "variants/logitrans/2-3",
+    "company_number": "2",
+    "schema": "s2_lt",
+    "table": "shipments",
+    "object": "Отправления",
+    "field1": "tracking",
+    "field2": "destination",
+    "work": "work/sprint-02/LT-23",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-WH",
+          "vlan": 30,
+          "ip": "10.23.30.10",
+          "gateway": "10.23.30.1",
+          "port": "SW1 Fa0/2"
+        },
+        {
+          "name": "PC-DISP",
+          "vlan": 30,
+          "ip": "10.23.30.11",
+          "gateway": "10.23.30.1",
+          "port": "SW2 Fa0/4"
+        },
+        {
+          "name": "SRV",
+          "vlan": 40,
+          "ip": "10.23.40.10",
+          "gateway": "10.23.40.1",
+          "port": "SW2 Fa0/6"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.23.30.1",
+          "subnet": "10.23.30.0/24"
+        },
+        {
+          "interface": "Gi0/0.40",
+          "vlan": 40,
+          "ip": "10.23.40.1",
+          "subnet": "10.23.40.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ SW2 Gi0/2 (30,40)",
+        "SW2 Gi0/1 ↔ R1 Gi0/0 (30,40)"
+      ]
+    }
+  },
+  {
+    "variant": "2.4",
+    "company": "LogiTrans",
+    "unit": "Склад №4",
+    "unit_code": "LT-24",
+    "folder": "variants/logitrans/2-4",
+    "company_number": "2",
+    "schema": "s2_lt",
+    "table": "shipments",
+    "object": "Отправления",
+    "field1": "tracking",
+    "field2": "destination",
+    "work": "work/sprint-02/LT-24",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-WH",
+          "vlan": 30,
+          "ip": "10.24.30.10",
+          "gateway": "10.24.30.1",
+          "port": "SW1 Fa0/2"
+        },
+        {
+          "name": "PC-DISP",
+          "vlan": 30,
+          "ip": "10.24.30.11",
+          "gateway": "10.24.30.1",
+          "port": "SW2 Fa0/4"
+        },
+        {
+          "name": "SRV",
+          "vlan": 40,
+          "ip": "10.24.40.10",
+          "gateway": "10.24.40.1",
+          "port": "SW2 Fa0/6"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.24.30.1",
+          "subnet": "10.24.30.0/24"
+        },
+        {
+          "interface": "Gi0/0.40",
+          "vlan": 40,
+          "ip": "10.24.40.1",
+          "subnet": "10.24.40.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ SW2 Gi0/2 (30,40)",
+        "SW2 Gi0/1 ↔ R1 Gi0/0 (30,40)"
+      ]
+    }
+  },
+  {
+    "variant": "2.5",
+    "company": "LogiTrans",
+    "unit": "Склад №5",
+    "unit_code": "LT-25",
+    "folder": "variants/logitrans/2-5",
+    "company_number": "2",
+    "schema": "s2_lt",
+    "table": "shipments",
+    "object": "Отправления",
+    "field1": "tracking",
+    "field2": "destination",
+    "work": "work/sprint-02/LT-25",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-WH",
+          "vlan": 30,
+          "ip": "10.25.30.10",
+          "gateway": "10.25.30.1",
+          "port": "SW1 Fa0/2"
+        },
+        {
+          "name": "PC-DISP",
+          "vlan": 30,
+          "ip": "10.25.30.11",
+          "gateway": "10.25.30.1",
+          "port": "SW2 Fa0/4"
+        },
+        {
+          "name": "SRV",
+          "vlan": 40,
+          "ip": "10.25.40.10",
+          "gateway": "10.25.40.1",
+          "port": "SW2 Fa0/6"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.30",
+          "vlan": 30,
+          "ip": "10.25.30.1",
+          "subnet": "10.25.30.0/24"
+        },
+        {
+          "interface": "Gi0/0.40",
+          "vlan": 40,
+          "ip": "10.25.40.1",
+          "subnet": "10.25.40.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ SW2 Gi0/2 (30,40)",
+        "SW2 Gi0/1 ↔ R1 Gi0/0 (30,40)"
+      ]
+    }
+  },
+  {
+    "variant": "3.1",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №1",
+    "unit_code": "SP-31",
+    "folder": "variants/servicepro/3-1",
+    "company_number": "3",
+    "schema": "s2_sp",
+    "table": "work_orders",
+    "object": "Сервисные работы",
+    "field1": "equipment",
+    "field2": "work_type",
+    "work": "work/sprint-02/SP-31",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-ENG1",
+          "vlan": 50,
+          "ip": "10.31.50.10",
+          "gateway": "10.31.50.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "PC-ENG2",
+          "vlan": 50,
+          "ip": "10.31.50.11",
+          "gateway": "10.31.50.1",
+          "port": "SW1 Fa0/5"
+        },
+        {
+          "name": "SRV",
+          "vlan": 60,
+          "ip": "10.31.60.10",
+          "gateway": "10.31.60.1",
+          "port": "SW1 Fa0/7"
+        },
+        {
+          "name": "PC-GUEST",
+          "vlan": null,
+          "ip": "10.31.70.10",
+          "gateway": "10.31.70.1",
+          "port": "R1 Gi0/1"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.50",
+          "vlan": 50,
+          "ip": "10.31.50.1",
+          "subnet": "10.31.50.0/24"
+        },
+        {
+          "interface": "Gi0/0.60",
+          "vlan": 60,
+          "ip": "10.31.60.1",
+          "subnet": "10.31.60.0/24"
+        },
+        {
+          "interface": "Gi0/1",
+          "vlan": null,
+          "ip": "10.31.70.1",
+          "subnet": "10.31.70.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (50,60)"
+      ]
+    }
+  },
+  {
+    "variant": "3.2",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №2",
+    "unit_code": "SP-32",
+    "folder": "variants/servicepro/3-2",
+    "company_number": "3",
+    "schema": "s2_sp",
+    "table": "work_orders",
+    "object": "Сервисные работы",
+    "field1": "equipment",
+    "field2": "work_type",
+    "work": "work/sprint-02/SP-32",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-ENG1",
+          "vlan": 50,
+          "ip": "10.32.50.10",
+          "gateway": "10.32.50.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "PC-ENG2",
+          "vlan": 50,
+          "ip": "10.32.50.11",
+          "gateway": "10.32.50.1",
+          "port": "SW1 Fa0/5"
+        },
+        {
+          "name": "SRV",
+          "vlan": 60,
+          "ip": "10.32.60.10",
+          "gateway": "10.32.60.1",
+          "port": "SW1 Fa0/7"
+        },
+        {
+          "name": "PC-GUEST",
+          "vlan": null,
+          "ip": "10.32.70.10",
+          "gateway": "10.32.70.1",
+          "port": "R1 Gi0/1"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.50",
+          "vlan": 50,
+          "ip": "10.32.50.1",
+          "subnet": "10.32.50.0/24"
+        },
+        {
+          "interface": "Gi0/0.60",
+          "vlan": 60,
+          "ip": "10.32.60.1",
+          "subnet": "10.32.60.0/24"
+        },
+        {
+          "interface": "Gi0/1",
+          "vlan": null,
+          "ip": "10.32.70.1",
+          "subnet": "10.32.70.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (50,60)"
+      ]
+    }
+  },
+  {
+    "variant": "3.3",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №3",
+    "unit_code": "SP-33",
+    "folder": "variants/servicepro/3-3",
+    "company_number": "3",
+    "schema": "s2_sp",
+    "table": "work_orders",
+    "object": "Сервисные работы",
+    "field1": "equipment",
+    "field2": "work_type",
+    "work": "work/sprint-02/SP-33",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-ENG1",
+          "vlan": 50,
+          "ip": "10.33.50.10",
+          "gateway": "10.33.50.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "PC-ENG2",
+          "vlan": 50,
+          "ip": "10.33.50.11",
+          "gateway": "10.33.50.1",
+          "port": "SW1 Fa0/5"
+        },
+        {
+          "name": "SRV",
+          "vlan": 60,
+          "ip": "10.33.60.10",
+          "gateway": "10.33.60.1",
+          "port": "SW1 Fa0/7"
+        },
+        {
+          "name": "PC-GUEST",
+          "vlan": null,
+          "ip": "10.33.70.10",
+          "gateway": "10.33.70.1",
+          "port": "R1 Gi0/1"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.50",
+          "vlan": 50,
+          "ip": "10.33.50.1",
+          "subnet": "10.33.50.0/24"
+        },
+        {
+          "interface": "Gi0/0.60",
+          "vlan": 60,
+          "ip": "10.33.60.1",
+          "subnet": "10.33.60.0/24"
+        },
+        {
+          "interface": "Gi0/1",
+          "vlan": null,
+          "ip": "10.33.70.1",
+          "subnet": "10.33.70.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (50,60)"
+      ]
+    }
+  },
+  {
+    "variant": "3.4",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №4",
+    "unit_code": "SP-34",
+    "folder": "variants/servicepro/3-4",
+    "company_number": "3",
+    "schema": "s2_sp",
+    "table": "work_orders",
+    "object": "Сервисные работы",
+    "field1": "equipment",
+    "field2": "work_type",
+    "work": "work/sprint-02/SP-34",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-ENG1",
+          "vlan": 50,
+          "ip": "10.34.50.10",
+          "gateway": "10.34.50.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "PC-ENG2",
+          "vlan": 50,
+          "ip": "10.34.50.11",
+          "gateway": "10.34.50.1",
+          "port": "SW1 Fa0/5"
+        },
+        {
+          "name": "SRV",
+          "vlan": 60,
+          "ip": "10.34.60.10",
+          "gateway": "10.34.60.1",
+          "port": "SW1 Fa0/7"
+        },
+        {
+          "name": "PC-GUEST",
+          "vlan": null,
+          "ip": "10.34.70.10",
+          "gateway": "10.34.70.1",
+          "port": "R1 Gi0/1"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.50",
+          "vlan": 50,
+          "ip": "10.34.50.1",
+          "subnet": "10.34.50.0/24"
+        },
+        {
+          "interface": "Gi0/0.60",
+          "vlan": 60,
+          "ip": "10.34.60.1",
+          "subnet": "10.34.60.0/24"
+        },
+        {
+          "interface": "Gi0/1",
+          "vlan": null,
+          "ip": "10.34.70.1",
+          "subnet": "10.34.70.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (50,60)"
+      ]
+    }
+  },
+  {
+    "variant": "3.5",
+    "company": "ServicePro",
+    "unit": "Сервисный участок №5",
+    "unit_code": "SP-35",
+    "folder": "variants/servicepro/3-5",
+    "company_number": "3",
+    "schema": "s2_sp",
+    "table": "work_orders",
+    "object": "Сервисные работы",
+    "field1": "equipment",
+    "field2": "work_type",
+    "work": "work/sprint-02/SP-35",
+    "network": {
+      "revision": 2,
+      "mask": "255.255.255.0",
+      "endpoints": [
+        {
+          "name": "PC-ENG1",
+          "vlan": 50,
+          "ip": "10.35.50.10",
+          "gateway": "10.35.50.1",
+          "port": "SW1 Fa0/3"
+        },
+        {
+          "name": "PC-ENG2",
+          "vlan": 50,
+          "ip": "10.35.50.11",
+          "gateway": "10.35.50.1",
+          "port": "SW1 Fa0/5"
+        },
+        {
+          "name": "SRV",
+          "vlan": 60,
+          "ip": "10.35.60.10",
+          "gateway": "10.35.60.1",
+          "port": "SW1 Fa0/7"
+        },
+        {
+          "name": "PC-GUEST",
+          "vlan": null,
+          "ip": "10.35.70.10",
+          "gateway": "10.35.70.1",
+          "port": "R1 Gi0/1"
+        }
+      ],
+      "router_interfaces": [
+        {
+          "interface": "Gi0/0.50",
+          "vlan": 50,
+          "ip": "10.35.50.1",
+          "subnet": "10.35.50.0/24"
+        },
+        {
+          "interface": "Gi0/0.60",
+          "vlan": 60,
+          "ip": "10.35.60.1",
+          "subnet": "10.35.60.0/24"
+        },
+        {
+          "interface": "Gi0/1",
+          "vlan": null,
+          "ip": "10.35.70.1",
+          "subnet": "10.35.70.0/24"
+        }
+      ],
+      "trunks": [
+        "SW1 Gi0/1 ↔ R1 Gi0/0 (50,60)"
+      ]
+    }
+  }
+]
