@@ -39,6 +39,7 @@ async function handle(req,res) {
   const path = new URL(req.url, 'http://localhost').pathname;
   try {
     if (req.method === 'GET' && path === '/api/health') {
+      await pool.query('SELECT 1');
       return reply(res,200,{status:'ok',database:'connected',service:'pm01-tickets'});
     }
     if (req.method === 'GET' && path === '/api/info') {
