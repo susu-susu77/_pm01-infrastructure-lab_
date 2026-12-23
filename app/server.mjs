@@ -1,6 +1,7 @@
 import http from 'node:http';
 import pg from 'pg';
 import {validateTicket, validateStatus} from './validation.mjs';
+import {RequestError, httpErrorResponse} from './http-errors.mjs';
 
 const pool = new pg.Pool({
   host: process.env.DB_HOST || '127.0.0.1',
@@ -11,6 +12,9 @@ const pool = new pg.Pool({
   max: 3,
   connectionTimeoutMillis: 2500
 });
+// pg may emit an error on an idle pooled connection when PostgreSQL is stopped.
+// An error event without a listener would terminate the Node.js process.
+pool.on('error', error => console.error('Ошибка соединения с БД:', error.message));
 const company = process.env.COMPANY || 'TechStore';
 const variant = process.env.VARIANT || '1.1';
 const unitCode = process.env.UNIT_CODE || 'TS-11';
@@ -25,10 +29,10 @@ async function jsonBody(req) {
   let body = '';
   for await (const chunk of req) {
     body += chunk;
-    if (body.length > 20000) throw Object.assign(new Error('Слишком большое тело запроса'), {code:413});
+    if (body.length > 20000) throw new RequestError(413, 'Слишком большое тело запроса');
   }
   try { return JSON.parse(body); }
-  catch { throw Object.assign(new Error('Неверный JSON'), {code:400}); }
+  catch { throw new RequestError(400, 'Неверный JSON'); }
 }
 
 async function handle(req,res) {
@@ -66,7 +70,8 @@ async function handle(req,res) {
     return reply(res,404,{error:'Маршрут не найден',path});
   } catch (error) {
     console.error('Ошибка запроса:',error.message);
-    return reply(res,error.code||500,{error:error.code?error.message:'Ошибка сервера'});
+    const {status, message} = httpErrorResponse(error);
+    return reply(res,status,{error:message});
   }
 }
 http.createServer(handle).listen(Number(process.env.PORT||3000),'0.0.0.0',()=>console.log('API слушает порт 3000'));
